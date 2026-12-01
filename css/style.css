@@ -1,0 +1,8 @@
+Test{
+font-family:'Lexend Deca',sans-serif;
+font-size:1.6rem;
+}
+
+.found-page {
+  background: radial-gradient(circle, #000000 0%, #222222 100%);
+}
